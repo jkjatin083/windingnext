@@ -1,0 +1,5 @@
+{
+  "routes": [
+    { "src": "/(?!api/)(?!maintenance\\.html$)(.*)", "dest": "/maintenance.html", "status": 503 }
+  ]
+}
